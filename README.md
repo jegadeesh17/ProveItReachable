@@ -40,7 +40,7 @@ Given a public GitHub repository URL, ProveItReachable:
 
 Figures from [`eval/results/latest.json`](eval/results/latest.json): run 2026-10-29, model `nvidia/nemotron-3-super-120b-a12b`, 30 cases, 4 errored; precision 0.91, recall 0.67.
 
-- **Benchmark Size**: 30 labelled test cases across 26 open-source Python repositories
+- **Benchmark Size**: 30 labelled test cases from 26 sources: 23 small fixture projects written for this benchmark and 3 real open-source repositories
 - **Likely-Reachable Precision**: **0.91** (10 of 11 positive claims verified correct against ground truth)
 - **Recall**: **0.67** (detects 10 of 15 true reachable call paths)
 - **Abstention Rate**: 23.3% (explicitly reports `uncertain` when evidence is incomplete or ambiguously scoped)
