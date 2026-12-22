@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Nebius LLM client (Nemotron-3-Super-120B) with native tool calling and structured token metering.
 - AST analysis tool and tool-calling reasoning loop for reachability graph inspection.
 - Core scanning pipeline, dependency compilation, and LangSmith execution tracing.
-- Evaluation benchmark suite with 30 cases across 26 repositories and automated precision/recall scoring.
+- Evaluation benchmark suite with 30 cases from 26 sources (23 small fixture projects and 3 real open-source repositories) and automated precision/recall scoring.
 - HTTP API core with FastAPI, rate limiting, and security headers.
 - Hosted spend ledger on Hugging Face dataset with compare-and-swap concurrency checks.
 - Pre-recorded demo replays (`/?demo=<slug>`) serving real Sandbox proofs with zero runtime cost.
